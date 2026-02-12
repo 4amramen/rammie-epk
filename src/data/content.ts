@@ -59,8 +59,8 @@ export const content: SiteContent = {
     ogImage: "/images/og-image.svg",
   },
   hero: {
-    profileImage: "/images/rammie-profile.svg",
-    logoImage: "/images/rammie-logo.svg",
+    profileImage: "/images/rammie-profile.png",
+    logoImage: "/images/rammie-logo.png",
   },
   socials: [
     {
@@ -98,7 +98,7 @@ export const content: SiteContent = {
       sectionTitle: "Playgrnd Set (Over 1 Mil Views)",
       title:
         "DANCEHALL, JERSEY CLUB, AMAPIANO (VYBZ KARTEL, LILWAYNE, REMA, SHENSEEA) | PLAYGRND SERIES | RAMMIE",
-      youtubeId: "PPn9d7rgAYg",
+      youtubeId: "ZLR26V2MLts",
     },
     {
       type: "tiktok",

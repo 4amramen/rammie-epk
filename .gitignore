@@ -46,3 +46,6 @@ next-env.d.ts
 # local screenshots
 rammie-epk-fullpage.png
 public/rammie-komi-fullpage.png
+komi-fullpage.png
+local-fullpage.png
+local-updated-fullpage.png

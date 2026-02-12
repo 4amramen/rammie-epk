@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 @theme inline {
-  --color-navy-950: #070b1e;
+  --color-navy-950: #00011f;
   --color-navy-900: #0c1233;
   --color-navy-800: #111640;
   --color-navy-700: #1a2156;
@@ -14,7 +14,7 @@ html {
 }
 
 body {
-  background-color: #070b1e;
+  background-color: #00011f;
   color: #ffffff;
 }
 
@@ -23,7 +23,7 @@ body {
   width: 6px;
 }
 ::-webkit-scrollbar-track {
-  background: #070b1e;
+  background: #00011f;
 }
 ::-webkit-scrollbar-thumb {
   background: #263080;

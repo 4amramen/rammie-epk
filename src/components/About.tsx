@@ -9,17 +9,19 @@ export default function About() {
   const truncated = content.bio.slice(0, 250) + "...";
 
   return (
-    <section id="about" className="py-12 px-4">
-      <h2 className="text-2xl font-bold mb-4">About</h2>
-      <p className="text-white/80 leading-relaxed text-sm">
-        {expanded ? content.bio : truncated}
-      </p>
-      <button
-        onClick={() => setExpanded(!expanded)}
-        className="text-blue-400 hover:text-blue-300 text-sm mt-2 cursor-pointer bg-transparent border-none p-0"
-      >
-        {expanded ? "Read Less" : "Read More"}
-      </button>
+    <section id="about" className="py-6">
+      <h2 className="text-2xl font-semibold mb-4" style={{ letterSpacing: '-0.25px', lineHeight: '30px' }}>About</h2>
+      <div className="bg-navy-800/50 rounded-xl p-5">
+        <p className="text-base text-white/70 leading-5">
+          {expanded ? content.bio : truncated}
+        </p>
+        <button
+          onClick={() => setExpanded(!expanded)}
+          className="mt-3 text-sm text-white px-3 py-1.5 rounded-full border border-white hover:bg-white/10 transition cursor-pointer bg-transparent"
+        >
+          {expanded ? "Read Less" : "Read More"}
+        </button>
+      </div>
     </section>
   );
 }

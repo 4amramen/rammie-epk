@@ -10,7 +10,7 @@ const iconMap: Record<SocialLink["platform"], React.ComponentType<{ size: number
 
 export default function SocialIcons() {
   return (
-    <div className="flex flex-row gap-5">
+    <div className="flex flex-row gap-4">
       {content.socials.map((social) => {
         const Icon = iconMap[social.platform];
         return (
@@ -22,7 +22,7 @@ export default function SocialIcons() {
             aria-label={social.label}
             className="text-white opacity-70 hover:opacity-100 transition"
           >
-            <Icon size={24} />
+            <Icon size={22} />
           </a>
         );
       })}

@@ -12,7 +12,7 @@ export default function Home() {
     <>
       <Hero />
       <Navigation />
-      <main className="max-w-2xl mx-auto">
+      <main className="mx-auto px-8 py-8 sm:px-12" style={{ maxWidth: '736px' }}>
         <About />
         <MediaGrid />
         <PhotosToolkit />

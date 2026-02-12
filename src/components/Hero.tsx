@@ -4,13 +4,13 @@ import { content } from "@/data/content";
 
 export default function Hero() {
   return (
-    <section className="flex flex-col items-center pt-12 pb-8 px-4 gap-6">
+    <section className="flex flex-col items-center pt-12 pb-4 px-4 gap-4">
       <Image
         src={content.hero.profileImage}
         alt="RAMMIE"
-        width={160}
-        height={160}
-        className="rounded-full object-cover border-2 border-white/20"
+        width={200}
+        height={200}
+        className="rounded-full object-cover"
       />
       <Image
         src={content.hero.logoImage}
