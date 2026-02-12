@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400">
+  <rect width="400" height="400" fill="#111640"/>
+  <circle cx="200" cy="200" r="150" fill="#263080"/>
+  <text x="200" y="210" text-anchor="middle" fill="white" font-size="24" font-family="Arial">RAMMIE</text>
+</svg>
