@@ -1,21 +1,44 @@
-@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Inter:wght@400;500&display=swap');
 
-@theme inline {
-  --color-navy-950: #00011f;
-  --color-navy-900: #0c1233;
-  --color-navy-800: #111640;
-  --color-navy-700: #1a2156;
-  --color-navy-600: #263080;
-  --font-sans: var(--font-inter);
+/* ── Reset ── */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --bg: rgb(20, 20, 18);
+  --text: #fff;
+  --font-serif: 'Instrument Serif', serif;
+  --font-sans: 'Inter', sans-serif;
 }
 
 html {
   scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
 body {
-  background-color: #00011f;
-  color: #ffffff;
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans);
+  line-height: 1.5;
+  overflow-x: hidden;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
 }
 
 /* Subtle scrollbar */
@@ -23,26 +46,9 @@ body {
   width: 6px;
 }
 ::-webkit-scrollbar-track {
-  background: #00011f;
+  background: var(--bg);
 }
 ::-webkit-scrollbar-thumb {
-  background: #263080;
+  background: #333;
   border-radius: 3px;
-}
-
-/* YouTube iframe responsive */
-.video-container {
-  position: relative;
-  padding-bottom: 56.25%;
-  height: 0;
-  overflow: hidden;
-}
-.video-container iframe {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  border: 0;
-  border-radius: 0.5rem;
 }

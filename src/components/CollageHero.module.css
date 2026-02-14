@@ -1,0 +1,80 @@
+.hero {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  min-height: 600px;
+  overflow: hidden;
+  background-color: var(--bg);
+}
+
+.collageWrap {
+  position: absolute;
+  inset: 0;
+}
+
+.item {
+  position: absolute;
+  cursor: grab;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.item:active {
+  cursor: grabbing;
+}
+
+.item img {
+  width: 100%;
+  height: auto;
+  display: block;
+  pointer-events: none;
+}
+
+/* ── Title ── */
+.title {
+  position: absolute;
+  left: 50%;
+  top: 23vw;
+  transform: translateX(-50%);
+  z-index: 11;
+  pointer-events: none;
+  user-select: none;
+  text-align: center;
+}
+
+.title h1 {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: 5vw;
+  line-height: 0.77;
+  color: #fff;
+  white-space: nowrap;
+}
+
+/* Clamp for large screens */
+@media (min-width: 1470px) {
+  .title {
+    top: 340px;
+  }
+  .title h1 {
+    font-size: 73px;
+  }
+}
+
+/* ── Mobile ── */
+@media (max-width: 768px) {
+  .hero {
+    height: 100vh;
+    height: 100svh;
+    min-height: 100vh;
+  }
+
+  .title {
+    top: 55vw;
+  }
+
+  .title h1 {
+    font-size: 14vw;
+  }
+}
